@@ -1,0 +1,44 @@
+/* The coloured banner */
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+}
+
+/* Round profile picture (only shows once AVATAR is set) */
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  margin-bottom: 1rem;
+}
+
+/* Bio under the tagline, kept to a readable width */
+.bio {
+  max-width: 620px;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+}
+
+/* Buttons side by side, centred, stacking on phones */
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Cards stretch to equal height in each row */
+.topicCard {
+  height: 100%;
+}
