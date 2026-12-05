@@ -1,12 +1,12 @@
 Kathryn:
   name: Kathryn
-  title: test test testy test
+  # title: test test testy test
   url: https://www.linkedin.com/in/kathryn-m-5192a3347
-  # image_url: x
+  image_url: /img/avatar.png
   page: true
   socials:
     # x: twitterhandle
-    # linkedin: username
+    linkedin: kathryn-m-5192a3347
     github: cyberkaff
     # newsletter: 
 
