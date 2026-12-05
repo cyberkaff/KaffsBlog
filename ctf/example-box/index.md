@@ -3,7 +3,7 @@ title: Example Box — Writeup
 date: 2026-12-04
 slug: example-box
 authors: [Kathryn]
-tags: [htb, linux, easy]
+tags: [ctf, htb, linux, easy]
 ---
 
 test test

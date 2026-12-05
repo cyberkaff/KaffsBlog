@@ -1,4 +1,4 @@
-/* The coloured banner */
+/* Coloured banner */
 .heroBanner {
   padding: 4rem 0;
   text-align: center;
@@ -12,7 +12,7 @@
   }
 }
 
-/* Round profile picture (only shows once AVATAR is set) */
+/* Round profile picture (only shows when AVATAR is set) */
 .avatar {
   width: 140px;
   height: 140px;

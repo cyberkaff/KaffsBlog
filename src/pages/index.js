@@ -5,11 +5,9 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
-
-// When you have a picture: put it in static/img/ and set this to e.g. '/img/avatar.png'
-const AVATAR = null;
-
-// The cards under the banner. Edit the text and links freely.
+ 
+const AVATAR = '/img/avatar.png';
+ 
 const TOPICS = [
   {
     title: 'Pentesting',
@@ -22,7 +20,7 @@ const TOPICS = [
     title: 'iOS',
     description:
       'iOS security, app testing and the occasional deep dive into how things work.',
-    link: '/blog',
+    link: '/blog/tags/ios',
     linkLabel: 'Read posts',
   },
   {
@@ -33,7 +31,7 @@ const TOPICS = [
     linkLabel: 'See writeups',
   },
 ];
-
+ 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
   const avatarUrl = useBaseUrl(AVATAR ?? '/');
@@ -48,22 +46,24 @@ function HomepageHeader() {
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <p className={styles.bio}>
-          I'm Kathryn, a penetration tester with an interest in web and iOS.
-          I love CTFs and Cats! ^..^
+        I'm Kathryn, a penetration tester interested in web security, iOS, online privacy and CTFs. Here I share my research, the tools I use and what I learn along the way.
+          <br />
+          <br />
+          More posts coming soon...
         </p>
         <div className={styles.buttons}>
           <Link className="button button--secondary button--lg" to="/blog">
             Read my blog
           </Link>
           <Link className="button button--secondary button--lg" to="/ctf">
-            CTFs!
+            CTF Writeups
           </Link>
         </div>
       </div>
     </header>
   );
 }
-
+ 
 function Topics() {
   return (
     <section className="container margin-vert--xl">
@@ -91,7 +91,7 @@ function Topics() {
     </section>
   );
 }
-
+ 
 export default function Home() {
   const {siteConfig} = useDocusaurusContext();
   return (
@@ -103,3 +103,4 @@ export default function Home() {
     </Layout>
   );
 }
+ 
